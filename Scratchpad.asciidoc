@@ -1,0 +1,7 @@
+## **Scratchpad for saving hints about the work**
+
+**Compiling ui-bundle.zip**
+
+npm install --legacy-peer-deps
+gulp preview
+gulp bundle
