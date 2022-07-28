@@ -3,5 +3,7 @@
 **Compiling ui-bundle.zip**
 
 npm install --legacy-peer-deps
+
 gulp preview
+
 gulp bundle
