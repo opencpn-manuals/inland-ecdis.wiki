@@ -1,0 +1,1 @@
+grep -rnw 'C:\Projects\opencpn-manuals\zzz-testing-ui\antora-ui-i18n' -e 'cette'
